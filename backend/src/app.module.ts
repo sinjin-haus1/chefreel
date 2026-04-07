@@ -8,6 +8,7 @@ import { RecipesModule } from './modules/recipes/recipes.module';
 import { VideosModule } from './modules/videos/videos.module';
 import { SocialModule } from './modules/social/social.module';
 import { AccountsModule } from './modules/accounts/accounts.module';
+import { CommonModule } from './common/common.module';
 
 @Module({
   imports: [
@@ -20,6 +21,7 @@ import { AccountsModule } from './modules/accounts/accounts.module';
       playground: true,
       introspection: true,
     }),
+    CommonModule,
     RecipesModule,
     VideosModule,
     SocialModule,
